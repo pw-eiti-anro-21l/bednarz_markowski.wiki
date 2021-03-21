@@ -20,5 +20,5 @@ W dowolnym momencie po uruchomieniu węzła możliwa jest zmiana klawiszy steruj
 
 Zmiany można również dokonać w pliku zad1.launch.py.
 # Mechanizm komunikacji
-Komunikacja między węzłami działa w następujący sposób: Stworzony przez nas węzeł sterowania (publisher) wysyła nowe prędkości (przez zmienną Twist) dla żółwia na temat, którego słuchaczem jest symulator turtlesim.
+Komunikacja między węzłami działa w następujący sposób: stworzony przez nas węzeł sterowania o nazwie "program" (jako publisher) wysyła nowe prędkości (przez zmienną Twist) do żółwia, zaś symulator turtlesim (/sim) nasłuchuje tych danych.
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RN2tJQC/163970215-261904632086317-1645089458186026170-n.png" alt="163970215-261904632086317-1645089458186026170-n" border="0"></a>

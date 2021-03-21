@@ -18,4 +18,4 @@ W dowolnym momencie po uruchomieniu węzła możliwa jest zmiana klawiszy steruj
 
 # Mechanizm komunikacji
 Komunikacja między węzłami działa w następujący sposób. Stworzony przez nas węzeł sterowania wysyła nowe prędkości dla żółwia na temat, którego słuchaczem jest symulator turtlesim.
-![](<a href="https://imgbb.com/"><img src="https://i.ibb.co/RN2tJQC/163970215-261904632086317-1645089458186026170-n.png" alt="163970215-261904632086317-1645089458186026170-n" border="0"></a>)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/RN2tJQC/163970215-261904632086317-1645089458186026170-n.png" alt="163970215-261904632086317-1645089458186026170-n" border="0"></a>

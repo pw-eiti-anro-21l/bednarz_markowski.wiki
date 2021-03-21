@@ -1,5 +1,5 @@
 # Wprowadzenie
-Naszym zadaniem było napisanie prostego węzła ros do sterowania żółwiem z symulatora turtlesim za pomocą przycisków z klawiatury (wczytanych do węzła jako parametry).
+Naszym zadaniem było napisanie prostego węzła ros do sterowania żółwiem z symulatora turtlesim za pomocą przycisków z klawiatury (wczytanych jako parametry).
 # Pliki źródłowe
 Paczka zawierająca węzeł sterowania nazywa się lab1.
 Plik zawierający program sterujący żółwiem nazywa się my_teleop.py.

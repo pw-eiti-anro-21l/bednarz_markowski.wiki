@@ -12,4 +12,14 @@ Paczka zawierająca rozwiązanie zadania nazywa się lab2. Znajdują się w niej
 
 ***
 W celu uruchomienia programu nalezy najpierw pobrać paczkę z repozytorium i zbudować ją poleceniem 
+
 `colcon build`
+
+Następnie nalezy dodać środowisko do źródeł. Wtedy żeby uruchomić program wystarczy użyć polecenia:
+
+`ros2 launch lab2 zablokowane.launch.py` dla wariantu ze stacjonarnym robotem.
+
+`ros2 launch lab2 move.launch.py` dla wariantu z ruchomym robotem.
+
+W obu przypadkach pojawi się okno aplikacji rViz z widocznym robotem.
+W przypadku ruchomego robota, program _joint_state_publisher.py_ zada robotowi prostą zapętloną sekwencje ruchów.

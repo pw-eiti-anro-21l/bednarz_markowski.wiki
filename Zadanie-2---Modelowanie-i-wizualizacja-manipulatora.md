@@ -51,7 +51,12 @@ Wtedy węzeł _joint_state_publisher_ zada robotowi prostą zapętloną sekwencj
 
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/ruchome.png)
 
-Wygląd manipulatora w wersji z zablokowanymi stawami:
+# Wygląd 
+1. manipulator w wersji z zablokowanymi stawami (`robotZablokowane.urdf.xacro.xml`):
 
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/manipulator.png)
+
+1. manipulator w ruchu (`robotRuch.urdf.xacro.xml`):
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/wruchu.png)
 

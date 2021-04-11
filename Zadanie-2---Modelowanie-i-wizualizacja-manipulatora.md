@@ -38,6 +38,8 @@ Następnie nalezy dodać środowisko do źródeł. Wtedy żeby uruchomić progra
 
 `ros2 launch lab2 zablokowane.launch.py` dla wariantu ze stacjonarnym robotem.
 
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/zablokowane.png)
+
 `ros2 launch lab2 move.launch.py` dla wariantu z ruchomym robotem.
 
 W obu przypadkach pojawi się okno aplikacji rViz z widocznym robotem.
@@ -45,4 +47,11 @@ W przypadku ruchomego robota, należy również w drugim oknie wykonać poleceni
 
 `ros2 launch lab2 joint.launch.py` 
 
-Wtedy program _joint_state_publisher.py_ zada robotowi prostą zapętloną sekwencje ruchów.
+Wtedy węzeł _joint_state_publisher_ zada robotowi prostą zapętloną sekwencje ruchów.
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/ruchome.png)
+
+Wygląd manipulatora w wersji z zablokowanymi stawami:
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab2/dokumentacja/manipulator.png)
+

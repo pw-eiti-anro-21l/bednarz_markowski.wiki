@@ -8,6 +8,15 @@ Następnie dany manipulator mieliśmy wprawić w ruch prostym programem, a efekt
 
 ***
 Paczka zawierająca rozwiązanie zadania nazywa się lab2. Znajdują się w niej 2 pliki launch odpowiadające za uruchomienie programu rViz w 2 konfiguracjach - z robotem ruszającym się i z robotem z zablokowanymi stawami. Program sterujący ruchami robota nazywa się _joint_state_publisher.py_.
+
+# Działanie
+
+***
+Wpierw należy przeliczyć parametry z macierzy D-H  
+(napisz tu cos o tym jak to przelicza do tego yamla i potem do urdf bo ja nie wiem xd)
+
+
+
 # Uruchomienie
 
 ***

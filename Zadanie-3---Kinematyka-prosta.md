@@ -54,4 +54,4 @@ Widzimy w górnym oknie konsoli pozycje obliczoną przez węzeł nonkdl (w rViz 
 
 <a href="https://ibb.co/PQ5F0MS"><img src="https://i.ibb.co/NSLtbr4/3.png" alt="3" border="0"></a>
 
-Widzimy, że we wszystkich przypadkach programy wyznaczają poprawną (i tą samą) pozycje końcówki manipulatora.
+Widzimy, że we wszystkich przypadkach programy wyznaczają poprawną (i tą samą z pewną dokładnością) pozycje końcówki manipulatora.

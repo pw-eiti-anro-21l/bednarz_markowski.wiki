@@ -49,3 +49,9 @@ Sprawdziliśmy publikowane przez programy współrzędne dla kilku ustawień man
 <a href="https://ibb.co/VMtcW70"><img src="https://i.ibb.co/L98XzLD/1.png" alt="1" border="0"></a><br /><a target='_blank' href='https://pl.imgbb.com/'></a><br />
 
 Widzimy w górnym oknie konsoli pozycje obliczoną przez węzeł nonkdl (w rViz odpowiada mu układ dłuższy i węższy). W dolnym oknie zaś, tą wyliczoną przez węzeł kdl (w rViz odpowiada mu układ krótszy i "grubszy").
+
+<a href="https://ibb.co/KD7Kjj4"><img src="https://i.ibb.co/9h2Z99K/2.png" alt="2" border="0"></a>
+
+<a href="https://ibb.co/PQ5F0MS"><img src="https://i.ibb.co/NSLtbr4/3.png" alt="3" border="0"></a>
+
+Widzimy, że we wszystkich przypadkach programy wyznaczają poprawną (i tą samą) pozycje końcówki manipulatora.

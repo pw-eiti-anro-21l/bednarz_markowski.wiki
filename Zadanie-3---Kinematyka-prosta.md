@@ -72,3 +72,6 @@ Widzimy w górnym oknie konsoli pozycje obliczoną przez węzeł nonkdl (w rViz 
 <a href="https://ibb.co/PQ5F0MS"><img src="https://i.ibb.co/NSLtbr4/3.png" alt="3" border="0"></a>
 
 Widzimy, że we wszystkich przypadkach programy wyznaczają poprawną (i tą samą z pewną dokładnością) pozycje końcówki manipulatora.
+
+Graf węzłów przy uruchomieniu wszystkich plików wygląda następująco:
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab3/resource/graflab3.png)

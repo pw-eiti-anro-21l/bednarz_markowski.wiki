@@ -46,3 +46,4 @@ w zależności od tego, który węzeł nas interesuje.
 ***
 W tej części dokumentacji sprawdzimy poprawność działania programów.
 Sprawdziliśmy publikowane przez programy współrzędne dla kilku ustawień manipulatora.
+![](https://ibb.co/VMtcW70)

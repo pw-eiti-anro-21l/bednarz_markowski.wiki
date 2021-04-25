@@ -20,7 +20,7 @@ W celu poprawnej kompilacji i działania całej paczki, może ona wymagać insta
 
 - pakiet python mathutils, który można zainstalowac poleceniem:
 
-`pip install mathutils`
+`pip3 install mathutils`
 
 - kdl, który można zainstalowac poleceniem:
 

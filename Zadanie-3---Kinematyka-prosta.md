@@ -46,6 +46,6 @@ w zależności od tego, który węzeł nas interesuje.
 ***
 W tej części dokumentacji sprawdzimy poprawność działania programów.
 Sprawdziliśmy publikowane przez programy współrzędne dla kilku ustawień manipulatora.
-![](<a href="https://ibb.co/VMtcW70"><img src="https://i.ibb.co/L98XzLD/1.png" alt="1" border="0"></a><br /><a target='_blank' href='https://pl.imgbb.com/'></a><br />
+<a href="https://ibb.co/VMtcW70"><img src="https://i.ibb.co/L98XzLD/1.png" alt="1" border="0"></a><br /><a target='_blank' href='https://pl.imgbb.com/'></a><br />
 
 Widzimy w górnym oknie konsoli pozycje obliczoną przez węzeł nonkdl (w rViz odpowiada mu układ dłuższy i węższy). W dolnym oknie zaś, tą wyliczoną przez węzeł kdl (w rViz odpowiada mu układ krótszy i "grubszy").

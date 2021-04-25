@@ -13,6 +13,23 @@ Paczka zawierająca rozwiązanie zadania nazywa się lab3. Znajdują się w niej
 # Uruchomienie
 
 ***
+W celu poprawnej kompilacji i działania całej paczki, może ona wymagać instalacji dodatkowych pakietów:
+- joint state publisher gui, który można zainstalować poleceniem:
+
+`sudo apt-get install ros-foxy-joint-state-publisher-gui`
+
+- pakiet python mathutils, który można zainstalowac poleceniem:
+
+`pip install mathutils`
+
+- kdl, który można zainstalowac poleceniem:
+
+`sudo apt-get install python3-pykdl`
+
+
+***
+
+
 W celu uruchomienia programu nalezy pobrać paczkę z repozytorium i skompilować ją poleceniem
 
 `colcon build`

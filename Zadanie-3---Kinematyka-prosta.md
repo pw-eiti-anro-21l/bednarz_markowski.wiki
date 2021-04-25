@@ -8,7 +8,7 @@ Obydwa programy miały wyznaczyć pozycję końcówki manipulatora znając tylko
 # Pliki źródłowe
 
 ***
-Paczka zawierająca rozwiązanie zadania nazywa się lab3. Znajdują się w niej 3 (?) pliki launch. Pierwszy (...) uruchamia program rViz i joint_state_publisher - pozwolą nam one zadać ruch manipulatorowi i zwizualizować położenie końcówki wyznaczone przez programy. Pozostałe dwa uruchamiają odpowiednio dwa programy opisane we wprowadzeniu do zadania.
+Paczka zawierająca rozwiązanie zadania nazywa się lab3. Znajdują się w niej 3 (?) pliki launch. Pierwszy (...) uruchamia program rViz i joint_state_publisher - pozwolą nam one zadać ruch manipulatorowi i zwizualizować położenie końcówki wyznaczone przez programy. Pozostałe dwa (... , ...) uruchamiają odpowiednio dwa programy opisane we wprowadzeniu do zadania.
 
 # Uruchomienie
 

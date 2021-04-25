@@ -46,4 +46,4 @@ w zależności od tego, który węzeł nas interesuje.
 ***
 W tej części dokumentacji sprawdzimy poprawność działania programów.
 Sprawdziliśmy publikowane przez programy współrzędne dla kilku ustawień manipulatora.
-![](https://ibb.co/VMtcW70)
+![](<a href="https://ibb.co/VMtcW70"><img src="https://i.ibb.co/L98XzLD/1.png" alt="1" border="0"></a><br /><a target='_blank' href='https://pl.imgbb.com/'>prywatny hosting zdjęć</a><br />)

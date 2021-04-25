@@ -21,6 +21,8 @@ Po dodaniu środowiska do źródeł, należy uruchomić rViz poleceniem
 
 `ros2 launch lab3 rviz.launch.py`
 
+Polecenie uruchomi 2 okna - program rViz i gui do zadawania kąta połączeniom manipulatora.
+
 Następnie możemy uruchomić węzły obliczające położenie końcówki poleceniami
 
 `ros2 launch lab3 nonkdl.launch.py`
@@ -29,7 +31,8 @@ i/lub
 
 `ros2 launch lab3 kdl.launch.py`
 
-Obliczana pozycja końcówki będzie na bieżąco wizualizowana w programie rViz, ale możliwe jest dokładne sprawdzenie obliczanych przez programy współrzędnych położenia końcówki uruchamiając w oddzielnym terminalu polecenie
+Obliczana pozycja końcówki będzie na bieżąco wizualizowana w programie rViz. Oznaczenia wyliczonych pozycji w rViz różnią się od siebie, aby można było je odróżnić i porównać.
+Możliwe jest dokładne sprawdzenie obliczanych przez programy współrzędnych położenia końcówki uruchamiając w oddzielnym terminalu polecenie
 
 `ros2 topic echo /non_kdl_pose`
 
@@ -37,7 +40,7 @@ lub
 
 `ros2 topic echo /kdl_pose`
 
-w zależności od tego, który węzeł uruchomiliśmy
+w zależności od tego, który węzeł nas interesuje.
 # Testy
 
 ***

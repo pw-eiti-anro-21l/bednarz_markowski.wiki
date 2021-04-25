@@ -8,7 +8,7 @@ Obydwa programy miały wyznaczyć pozycję końcówki manipulatora znając tylko
 # Pliki źródłowe
 
 ***
-Paczka zawierająca rozwiązanie zadania nazywa się lab3. Znajdują się w niej 3 (?) pliki launch. Pierwszy (...) uruchamia program rViz i joint_state_publisher - pozwolą nam one zadać ruch manipulatorowi i zwizualizować położenie końcówki wyznaczone przez programy. Pozostałe dwa (... , ...) uruchamiają odpowiednio dwa programy opisane we wprowadzeniu do zadania.
+Paczka zawierająca rozwiązanie zadania nazywa się lab3. Znajdują się w niej 3 pliki launch. Pierwszy (rviz.launch.py) uruchamia program rViz i joint_state_publisher - pozwolą nam one zadać ruch manipulatorowi i zwizualizować położenie końcówki wyznaczone przez programy. Pozostałe dwa (kdl.launch.py , nonkdl.launch.py) uruchamiają odpowiednio dwa programy opisane we wprowadzeniu do zadania.
 
 # Uruchomienie
 
@@ -19,24 +19,25 @@ W celu uruchomienia programu nalezy pobrać paczkę z repozytorium i skompilowa�
 
 Po dodaniu środowiska do źródeł, należy uruchomić rViz poleceniem
 
-`ros2 launch lab3 ...`
+`ros2 launch lab3 rviz.launch.py`
 
 Następnie możemy uruchomić węzły obliczające położenie końcówki poleceniami
 
-`ros2 launch lab3 ...`
+`ros2 launch lab3 nonkdl.launch.py`
 
-i
+i/lub
 
-`ros2 launch lab3 ...`
+`ros2 launch lab3 kdl.launch.py`
 
 Obliczana pozycja końcówki będzie na bieżąco wizualizowana w programie rViz, ale możliwe jest dokładne sprawdzenie obliczanych przez programy współrzędnych położenia końcówki uruchamiając w oddzielnym terminalu polecenie
 
-`ros2 topic echo /...`
+`ros2 topic echo /non_kdl_pose`
 
 lub
 
-`ros2 topic echo /...`
+`ros2 topic echo /kdl_pose`
 
+w zależności od tego, który węzeł uruchomiliśmy
 # Testy
 
 ***

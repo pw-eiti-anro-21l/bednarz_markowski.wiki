@@ -34,6 +34,9 @@ A, B, C - żądane ustawienie stawów manipulatora. Program zna limity stawów i
 
 T - czas ruchu. Program uniemożliwi wpisanie niepoprawnego czasu ruchu.
 
+Drugim sposobem użycia ustawienia powyższych parametrów jest komenda:
+
+`ros2 run lab4 client_jint **j1pose j2pose j3pose time type**`
 # Testy
 
 ***

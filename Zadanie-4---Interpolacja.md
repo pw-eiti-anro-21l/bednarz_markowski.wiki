@@ -20,7 +20,7 @@ W celu uruchomienia programu nalezy pobrać paczkę z repozytorium i skompilowa�
 
 Po dodaniu środowiska do źródeł, należy uruchomić rViz i węzeł jint poleceniem
 
-`ros2 launch lab3 Jint rviz.launch.py`
+`ros2 launch lab3 Jint_rviz.launch.py`
 
 Na ekranie pojawi się program rviz z widocznym w nim manipulatorem. Teraz w nowym terminalu, po dodaniu środowiska do źródeł, możemy wydać manipulatorowi polecenie ruchu wpisując:
 

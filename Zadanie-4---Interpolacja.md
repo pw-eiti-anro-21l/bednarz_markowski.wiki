@@ -7,7 +7,7 @@ Naszym zadaniem było napisanie programu interpolującego ruch manipulatora do z
 # Pliki źródłowe
 
 ***
-Paczka zawierająca rozwiązanie zadania nazywa się lab4. Znajdują się w niej 2 pliki launch. Pierwszy (Jint_rviz.launch.py) uruchamia program rViz i węzeł jint. Udostępnia nam to do użytku serwis wyznaczający ruch manipulatora. Drugi plik (...) uruchamia program rviz i węzeł oint, który wyznacza trajektorie obiektu (układu współrzędnych) w przestrzeni konfiguracyjnej.
+Paczka zawierająca rozwiązanie zadania nazywa się lab4. Znajdują się w niej 2 pliki launch. Pierwszy (Jint_rviz.launch.py) uruchamia program rViz i węzeł jint. Udostępnia nam to do użytku serwis wyznaczający ruch manipulatora. Drugi plik (Oint_rviz.launch.py) uruchamia program rviz i węzeł oint, który wyznacza trajektorie obiektu (układu współrzędnych) w przestrzeni konfiguracyjnej.
 
 # Uruchomienie
 
@@ -20,7 +20,7 @@ W celu uruchomienia programu nalezy pobrać paczkę z repozytorium i skompilowa�
 
 Po dodaniu środowiska do źródeł, należy uruchomić rViz i węzeł jint poleceniem
 
-`ros2 launch lab3 Jint_rviz.launch.py`
+`ros2 launch lab4 Jint_rviz.launch.py`
 
 Na ekranie pojawi się program rviz z widocznym w nim manipulatorem. Teraz w nowym terminalu, po dodaniu środowiska do źródeł, możemy wydać manipulatorowi polecenie ruchu wpisując:
 
@@ -37,7 +37,22 @@ T - czas ruchu. Program uniemożliwi wpisanie niepoprawnego czasu ruchu.
 Drugim sposobem użycia ustawienia powyższych parametrów jest komenda:
 
 `ros2 run lab4 client_jint j1pose j2pose j3pose time type`
-Gdzie w miejsce nazw parametrów należy stawić odpowiednie wartośći.
+
+Gdzie w miejsce nazw parametrów należy stawić odpowiednie wartości.
+
+Węzeł OINT uruchamia się analogicznie:
+
+`ros2 launch lab4 Jint_rviz.launch.py`
+
+Teraz, żeby wywołać ruch należy wpisać jedną z dwóch poniższych komend:
+
+`ros2 run lab4 client_oint x y z roll pitch yaw time type`
+
+`ros2 service call /oint_control_srv lab4_srv/srv/Oint "{ x: A, y: B, z: C, roll: D, pitch: E, yaw: F, time: T ,type: TYP}"`
+
+gdzie:
+TYP, T - typ interpolacji, czas ruchu jak powyżej
+A, B, C, D, E, F - żądane ustawienie układu: pozycja i orientacja
 
 # Testy
 

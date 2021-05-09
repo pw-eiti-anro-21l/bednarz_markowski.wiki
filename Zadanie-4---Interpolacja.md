@@ -47,6 +47,7 @@ Węzeł OINT uruchamia się analogicznie:
 Teraz, żeby wywołać ruch należy wpisać jedną z dwóch poniższych komend:
 
 `ros2 run lab4 client_oint x y z roll pitch yaw time type`
+zamieniając nazwy parametrów na wartości
 
 `ros2 service call /oint_control_srv lab4_srv/srv/Oint "{ x: A, y: B, z: C, roll: D, pitch: E, yaw: F, time: T ,type: TYP}"`
 

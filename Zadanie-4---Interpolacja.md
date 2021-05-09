@@ -51,7 +51,9 @@ Teraz, żeby wywołać ruch należy wpisać jedną z dwóch poniższych komend:
 `ros2 service call /oint_control_srv lab4_srv/srv/Oint "{ x: A, y: B, z: C, roll: D, pitch: E, yaw: F, time: T ,type: TYP}"`
 
 gdzie:
+
 TYP, T - typ interpolacji, czas ruchu jak powyżej
+
 A, B, C, D, E, F - żądane ustawienie układu: pozycja i orientacja
 
 # Testy

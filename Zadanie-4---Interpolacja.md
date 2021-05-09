@@ -1,7 +1,7 @@
 # Wprowadzenie
 
 ***
-Naszym zadaniem było napisanie programu interpolującego ruch manipulatora do zadanej mu pozycji. Program miał obliczać trajektorie na dwa sposoby.
+Naszym zadaniem było napisanie programu interpolującego ruch manipulatora do zadanej mu pozycji. Program miał obliczać trajektorie na dwa sposoby: stosując interpolacje liniową i dowolny inny rodzaj interpolacji. W naszym rozwiązaniu wybraliśmy interpolacje krzywymi sklejanymi (spline).
 
 
 # Pliki źródłowe

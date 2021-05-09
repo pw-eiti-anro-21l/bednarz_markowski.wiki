@@ -27,8 +27,11 @@ Na ekranie pojawi się program rviz z widocznym w nim manipulatorem. Teraz w now
 `ros2 service call /jint_control_srv lab4_srv/srv/Jint "{type: TYP, j1pose: A, j2pose: B, j3pose: C, time: T}"`
 
 gdzie:
+
 TYP - typ interpolacji, dostępne: Linear, Spline. Program uniemożliwi podanie niepoprawnego rodzaju interpolacji
+
 A, B, C - żądane ustawienie stawów manipulatora. Program zna limity stawów i podczas interpolacji nie dopuści do ich przekroczenia
+
 T - czas ruchu. Program uniemożliwi wpisanie niepoprawnego czasu ruchu.
 
 # Testy

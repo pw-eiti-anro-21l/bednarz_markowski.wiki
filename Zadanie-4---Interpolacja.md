@@ -115,4 +115,8 @@ Trajektoria ruchu dla poleceń:
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_trajektoria.png)
 
 Graf węzłów dla uruchomionego Jint_rviz.launch.py:
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/jint_graf.png)
+
+Graf węzłów dla uruchomionego Oint_rviz.launch.py:
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_graf.png)
 ***

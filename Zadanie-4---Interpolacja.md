@@ -88,7 +88,7 @@ Trajektoria ruchu końcówki dla poleceń:
 
 dla TYP = Linear
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_Linear.png)
-*niektóre przebiegi są nieliniowe, dlatego że śledzimy kwaterniony zmiennych roll, pitch i jaw, a nie je same
+*niektóre przebiegi są nieliniowe, dlatego że śledzimy kwaterniony zmiennych roll, pitch i yaw, a nie je same
 
 
 dla TYP = Spline

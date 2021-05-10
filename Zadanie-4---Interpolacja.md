@@ -9,6 +9,8 @@ Naszym zadaniem było napisanie programu interpolującego ruch manipulatora do z
 ***
 Paczka zawierająca rozwiązanie zadania nazywa się lab4. Znajdują się w niej 2 pliki launch. Pierwszy (Jint_rviz.launch.py) uruchamia program rViz i węzeł jint. Udostępnia nam to do użytku serwis wyznaczający ruch manipulatora. Drugi plik (Oint_rviz.launch.py) uruchamia program rviz i węzeł oint, który wyznacza trajektorie obiektu (układu współrzędnych) w przestrzeni konfiguracyjnej.
 
+W skład tego zadania wchodzą jeszcze pliki: "client_jint.py", "client_oint.py", "jint.py", "service_oint.py".
+
 # Uruchomienie
 
 ***

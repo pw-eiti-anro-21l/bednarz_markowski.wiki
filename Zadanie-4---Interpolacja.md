@@ -54,7 +54,7 @@ Gdzie w miejsce nazw parametrów należy stawić odpowiednie wartości.
 
 Węzeł OINT uruchamia się analogicznie:
 
-`ros2 launch lab4 Jint_rviz.launch.py`
+`ros2 launch lab4 Oint_rviz.launch.py`
 
 Teraz, żeby wywołać ruch należy wpisać jedną z dwóch poniższych komend:
 
@@ -114,4 +114,5 @@ Trajektoria ruchu dla poleceń:
 
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_trajektoria.png)
 
+Graf węzłów dla uruchomionego Jint_rviz.launch.py:
 ***

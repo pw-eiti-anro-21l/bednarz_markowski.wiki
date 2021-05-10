@@ -65,14 +65,15 @@ A, B, C, D, E, F - żądane ustawienie układu: pozycja i orientacja
 `ros2 run lab4 client_jint 0 0 0 2 TYP`
 
 dla TYP = Linear
-
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/jint_linear.png)
 dla TYP = Spline
-
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/jint_spline.png)
 Trajektoria ruchu końcówki dla poleceń:
 
 ros2 run lab4 client_jint 3 -1 1 2 Spline
 
 ros2 run lab4 client_jint 3 0 1 2 Linear
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/trajektoria_jint.png)
 
 2) Test na rodzaj interpolacji dla Oint:
 
@@ -82,13 +83,16 @@ ros2 run lab4 client_jint 3 0 1 2 Linear
 
 
 dla TYP = Linear
-
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_Linear.png)
 dla TYP = Spline
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_spline.png)
 
 Trajektoria ruchu dla poleceń:
 
 `ros2 run lab4 client_oint 2 -3 4 0.6 1.5 0.6 2 Linear`
 
 `ros2 run lab4 client_oint 0 5 -4 2.6 0 0.6 2 Spline`
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/oint_trajektoria.png)
 
 ***

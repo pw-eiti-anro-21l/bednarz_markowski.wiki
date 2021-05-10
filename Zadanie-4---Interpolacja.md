@@ -68,6 +68,8 @@ dla TYP = Linear
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/jint_linear.png)
 dla TYP = Spline
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/jint_spline.png)
+
+Widać, że trajektoria interpolowana liniowo ma ostrzejsze przebiegi w porównaniu do złagodzonych przebiegów interpolacji spline.
 Trajektoria ruchu końcówki dla poleceń:
 
 ros2 run lab4 client_jint 3 -1 1 2 Spline

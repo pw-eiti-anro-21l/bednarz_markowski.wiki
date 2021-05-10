@@ -35,9 +35,13 @@ A, B, C - żądane ustawienie stawów manipulatora. Program zna limity stawów i
 T - czas ruchu. Program uniemożliwi wpisanie niepoprawnego czasu ruchu.
 
 Limity jointów:
+
 1: -3.14; 3.14
+
 2: -1.57; 0
+
 3: -1.57; 1.57
+
 
 
 Drugim sposobem użycia ustawienia powyższych parametrów jest komenda:

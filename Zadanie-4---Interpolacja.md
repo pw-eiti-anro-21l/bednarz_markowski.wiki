@@ -73,9 +73,10 @@ Widać, że trajektoria interpolowana liniowo ma ostrzejsze przebiegi w porówna
 
 Trajektoria ruchu końcówki dla poleceń:
 
-ros2 run lab4 client_jint 3 -1 1 2 Spline
+`ros2 run lab4 client_jint 3 -1 1 2 Spline`
 
-ros2 run lab4 client_jint 3 0 1 2 Linear
+`ros2 run lab4 client_jint 3 0 1 2 Linear`
+
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab4/resource/trajektoria_jint.png)
 
 2) Test na rodzaj interpolacji dla Oint:

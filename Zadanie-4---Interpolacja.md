@@ -58,5 +58,37 @@ TYP, T - typ interpolacji, czas ruchu jak powyżej
 A, B, C, D, E, F - żądane ustawienie układu: pozycja i orientacja
 
 # Testy
+1) Test na rodzaj interpolacji dla Jint:
+
+`ros2 run lab4 client_jint 3 0 1 2 TYP`
+
+`ros2 run lab4 client_jint 0 0 0 2 TYP`
+
+dla TYP = Linear
+
+dla TYP = Spline
+
+Trajektoria ruchu końcówki dla poleceń:
+
+ros2 run lab4 client_jint 3 -1 1 2 Spline
+
+ros2 run lab4 client_jint 3 0 1 2 Linear
+
+2) Test na rodzaj interpolacji dla Oint:
+
+`ros2 run lab4 client_oint 2 3 4 0.3 1.5 2.6 3 TYP`
+
+`ros2 run lab4 client_oint 0 0 0 0 0 0 3 TYP`
+
+
+dla TYP = Linear
+
+dla TYP = Spline
+
+Trajektoria ruchu dla poleceń:
+
+`ros2 run lab4 client_oint 2 -3 4 0.6 1.5 0.6 2 Linear`
+
+`ros2 run lab4 client_oint 0 5 -4 2.6 0 0.6 2 Spline`
 
 ***

@@ -62,6 +62,11 @@ W tym wypadku wszystkie pozycje byłyby osiągalne, gdyby limity członu 3, był
 
 ![](https://i.imgur.com/7yMtuwH.png)
 
+# Ruch po prostokacie i elipsie
+
+ros2 service call /oint_figure_srv lab4_srv/srv/Figure "{figure: Ellipse, param_a: 0.3, param_b: 0.25, time: 10}"
+ros2 service call /oint_figure_srv lab4_srv/srv/Figure "{figure: Rectangle, param_a: 0.3, param_b: 0.25, time: 10}"
+
 # Testy
 Drugą częścią zadania było przetestowanie systemu zadając mu cykliczny ruch po trajektorii prostokątnej i o kształcie elipsy.
 ***

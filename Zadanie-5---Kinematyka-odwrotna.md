@@ -38,9 +38,6 @@ Przykładowa poprawna trajektoria:
 
 W wypadku zadania pozycji poza zasięgiem manipulatora, nowe pozycje przestaną być obliczane w momencie dojścia do granicy zasięgu:
 
-
-Możliwe jest zadanie takiej pozycji końcowej, że część punktów trajektorii będzie nieosiągalna:
-
 ![](https://i.imgur.com/SoDF9sm.png)
 
 Taka sytuacja jest dodatkowo sygnalizowana błędem w konsoli:

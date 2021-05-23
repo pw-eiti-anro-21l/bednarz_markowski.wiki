@@ -57,7 +57,7 @@ Możliwe jest też zadanie takiej pozycji końcowej, że tylko część pozycji 
 
 ![](https://i.imgur.com/dzbVzo9.png)
 
-W tym wypadku pozycje byłyby osiągalne, gdyby limity członu 3, były trochę większe
+W tym wypadku wszystkie pozycje byłyby osiągalne, gdyby limity członu 3, były trochę większe
 
 ![](https://i.imgur.com/7yMtuwH.png)
 

@@ -31,7 +31,7 @@ Na ekranie pojawi się program rviz z widocznym w nim manipulatorem. Teraz w now
 Gdzie w miejsce nazw parametrów należy stawić odpowiednie wartości. (w miejsce parametrów opisujących orientacje końcówki są wpisane 0, gdyż nie odgrywa ona żadnej roli w zadaniu)
 
 Przy podawaniu zadanej pozycji końcówki należy pamiętać o tym, że przestrzeń robocza manipulatora jest ograniczona. Węzeł ikin posiada jednak zabezpieczenia powstrzymujące go od obliczania/publikowania nowych pozycji, gdy są one nieosiągalne.
-W wypadku 
+W wypadku wystąpienia pozycji końcówki poza zasięgiem manipulatora, kinematyka odwrotna nie jest liczona. W wypadku, gdy obliczona nowa pozycja stawu przekracza jego limit, nie jest ona publikowana.
 
 Przykładowa poprawna trajektoria:
 

@@ -32,6 +32,27 @@ Gdzie w miejsce nazw parametrów należy stawić odpowiednie wartości. (w miejs
 
 Przy podawaniu zadanej pozycji końcówki należy pamiętać o tym, że przestrzeń robocza manipulatora jest ograniczona. Węzeł ikin posiada jednak zabezpieczenia powstrzymujące go od obliczania/publikowania nowych pozycji, gdy są one nieosiągalne.
 
+Przykładowa poprawna trajektoria:
+![](https://i.imgur.com/LTdLVIi.png)
+
+W wypadku zadania pozycji poza zasięgiem manipulatora, nowe pozycje przestaną być obliczane w momencie dojścia do granicy zasięgu:
+
+
+Możliwe jest zadanie takiej pozycji końcowej, że część punktów trajektorii będzie nieosiągalna:
+![](https://i.imgur.com/SoDF9sm.png)
+Taka sytuacja jest dodatkowo sygnalizowana błędem w konsoli:
+![](https://i.imgur.com/I4AOzdi.png)
+
+Możliwe jest też zadanie trajektorii, która jest nieosiągalna przez ograniczenia stawów manipulatora:
+![](https://i.imgur.com/IFdnoBw.png)
+W tym wypadku pozycja jest nieosiągalna, gdyż ramie manipulatora nie może zejść niżej.
+Takie sytuacje są również sygnalizowane w konsoli:
+![](https://i.imgur.com/9O5qGgx.png)
+
+Możliwe jest też zadanie takiej pozycji końcowej, że tylko część pozycji z całej trajektorii będzie nieosiągalna:
+![](https://i.imgur.com/dzbVzo9.png)
+W tym wypadku pozycje byłyby osiągalne, gdyby limity członu 3, były trochę większe
+![](https://i.imgur.com/7yMtuwH.png)
 # Testy
 Drugą częścią zadania było przetestowanie systemu zadając mu cykliczny ruch po trajektorii prostokątnej i o kształcie elipsy.
 ***

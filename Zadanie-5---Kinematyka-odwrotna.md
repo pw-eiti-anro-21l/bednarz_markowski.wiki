@@ -53,7 +53,7 @@ Takie sytuacje są również sygnalizowane w konsoli:
 
 ![](https://i.imgur.com/9O5qGgx.png)
 
-Możliwe jest też zadanie takiej pozycji końcowej, że tylko część pozycji z całej trajektorii będzie nieosiągalna:
+Możliwe jest też zadanie takiej pozycji końcowej, że tylko część pozycji z całej trajektorii będzie nieosiągalna, ale pozycja końcowa będzie osiągalna:
 
 ![](https://i.imgur.com/dzbVzo9.png)
 

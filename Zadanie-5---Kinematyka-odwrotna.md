@@ -70,7 +70,9 @@ Komenda do rysowania powyższych figur może być uruchomiona przez polecenia:
 albo `ros2 run lab5 client_figure_oint Type A B T`
 
 gdzie: T- czas ruchu
+
 Type- rodzaj figury Rectangle (prostokąt) / Ellipse (elipsa)
+
 A, B - długość i wysokość prostokąta / duża i mała oś elipsy
 
 # Testy

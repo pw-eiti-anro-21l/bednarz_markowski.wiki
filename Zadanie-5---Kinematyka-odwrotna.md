@@ -64,9 +64,32 @@ W tym wypadku wszystkie pozycje byłyby osiągalne, gdyby limity członu 3, był
 
 # Ruch po prostokacie i elipsie
 
-ros2 service call /oint_figure_srv lab4_srv/srv/Figure "{figure: Ellipse, param_a: 0.3, param_b: 0.25, time: 10}"
-ros2 service call /oint_figure_srv lab4_srv/srv/Figure "{figure: Rectangle, param_a: 0.3, param_b: 0.25, time: 10}"
+Komenda do rysowania powyższych figur może być uruchomiona przez polecenia:
+`ros2 service call /oint_figure_srv lab4_srv/srv/Figure "{figure: Type, param_a: A, param_b: B, time: T}"`
+
+albo `ros2 run lab5 client_figure_oint Type A B T`
+
+gdzie: T- czas ruchu
+Type- rodzaj figury Rectangle (prostokąt) / Ellipse (elipsa)
+A, B - długość i wysokość prostokąta / duża i mała oś elipsy
 
 # Testy
 Drugą częścią zadania było przetestowanie systemu zadając mu cykliczny ruch po trajektorii prostokątnej i o kształcie elipsy.
+
+Ruch po prostokącie:
+`ros2 run lab5 client_figure_oint Rectangle 0.2 0.45 5`
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/prostokat.png)
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/prostokat_przebieg.png)
+
+Ruch po elipsie:
+`ros2 run lab5 client_figure_oint Ellipse 0.2 0.15 5`
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/elipsa.png)
+
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/elipsa_przebieg.png)
+
+Graf węzłów wygląda następująco:
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/graf.png)
 ***

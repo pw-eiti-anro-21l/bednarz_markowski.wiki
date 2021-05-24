@@ -73,7 +73,7 @@ gdzie: T- czas ruchu
 
 Type- rodzaj figury Rectangle (prostokąt) / Ellipse (elipsa)
 
-A, B - długość i wysokość prostokąta / duża i mała oś elipsy
+A, B - długość i wysokość prostokąta / polowa dużej i małej oś elipsy
 
 # Testy
 Drugą częścią zadania było przetestowanie systemu zadając mu cykliczny ruch po trajektorii prostokątnej i o kształcie elipsy.

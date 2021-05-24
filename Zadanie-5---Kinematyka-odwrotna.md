@@ -7,7 +7,7 @@ Naszym zadaniem było napisanie programu rozwiązującego zadanie kinematyki odw
 # Pliki źródłowe
 
 ***
-Paczka zawierająca rozwiązanie zadania nazywa się lab5, zaś paczka zawierająca pliki .srv lab4_srv. W ramach rozwiązania zadania przygotowany został 1 plik launch - rviz_IKIN.launch.py. Uruchamia on program RVIZ, a także węzły oint (interpolujący trajektorie końcówki) i ikin (rozwiązujący zadanie kinematyki odwrotnej).
+Paczka zawierająca rozwiązanie zadania nazywa się lab5, zaś paczka zawierająca pliki .srv to lab4_srv. W ramach rozwiązania zadania przygotowany został 1 plik launch - rviz_IKIN.launch.py. Uruchamia on program RVIZ, a także węzły oint (interpolujący trajektorie końcówki) i ikin (rozwiązujący zadanie kinematyki odwrotnej).
 
 Ważny w zadaniu jest również plik client_oint.py: będący bardziej rozbudowaną wersją klienta serwisu z poprzedniego zadania, oraz client_figure_oint.py (klient serwisu do rysowania prostokątów i elips).
 

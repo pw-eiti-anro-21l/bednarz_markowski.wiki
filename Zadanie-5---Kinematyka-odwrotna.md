@@ -92,6 +92,8 @@ Ruch po elipsie:
 
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/elipsa_przebieg.png)
 
+Również podczas ruchu po figurach marker zmienia kolor w zależności czy dany punt jest osiągalny:
+![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/prostokat_poza_zasiegiem.png)
 Graf węzłów wygląda następująco:
 ![](https://github.com/pw-eiti-anro-21l/bednarz_markowski/blob/main/lab5/resource/graf.png)
 ***
